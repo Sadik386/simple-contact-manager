@@ -1,0 +1,19 @@
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+form input {
+  width: 60%; /* input takes 60% of form width */
+  max-width: 300px; /* don’t let it grow too big */
+  padding: 10px;
+}
+.form{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
